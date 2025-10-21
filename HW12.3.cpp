@@ -29,6 +29,8 @@ int main()
         }
 
         fout.close();
+
+        delete[] mass;
     }
     else
     {
